@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "871593756600",
+    "project_id": "labgk-79243",
+    "storage_bucket": "labgk-79243.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:871593756600:android:0759e53d80a652cc86f14d",
+        "android_client_info": {
+          "package_name": "com.example.labgk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2ZgSeEDo2vNMMvfCz6eKh27qPdAa8uKg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
